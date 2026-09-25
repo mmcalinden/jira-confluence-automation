@@ -1,0 +1,9 @@
+{
+    "chat.tools.terminal.autoApprove": {
+        "/^cd c:\\\\workspace\\\\hello-genai\\\\work\\\\module03-task; python main\\.py$/": {
+            "approve": true,
+            "matchCommandLine": true
+        },
+        "git init": true
+    }
+}
