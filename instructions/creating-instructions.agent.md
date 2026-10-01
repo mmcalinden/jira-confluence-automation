@@ -1,0 +1,10 @@
+- Store platform-agnostic instructions in `instructions/` as concise Markdown files named `[verb]-[topic].agent.md`.
+- Give each instruction one clear workflow; split unrelated or oversized guidance into focused files.
+- Write actionable bullet points in English and use relative paths for local references.
+- Read an existing instruction before changing it; preserve useful guidance and make targeted edits.
+- Add every instruction to `instructions/main.agent.md` with a one-line description and useful trigger keywords.
+- Keep the catalog as the routing index: identify matching tasks and direct the model to read and follow the relevant instruction.
+- For GitHub Copilot, add a `.github/prompts/to-[name].prompt.md` wrapper with `agent: agent` frontmatter and a direct reference to the instruction.
+- Use skills rather than plain instructions when a workflow depends on executable code, reference documentation, or reusable assets.
+- Verify that new files exist, local links resolve, and catalog entries and wrappers point to the intended instruction.
+- When creating status-report instructions, follow `instructions/create-status-report.agent.md` for its required report format.

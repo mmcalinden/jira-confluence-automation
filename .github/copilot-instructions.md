@@ -1,0 +1,2 @@
+- Always follow the instructions in [the instruction catalog](../instructions/main.agent.md).
+- Read the catalog completely, follow the applicable linked instruction, and reload the catalog on every prompt.
