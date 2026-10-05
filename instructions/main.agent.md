@@ -12,3 +12,5 @@ Each entry is an instruction file. Use its keywords to identify when it applies.
   + Keywords: weekly status report, team status, status update
 - [`./detect-duplicates.agent.md`](./detect-duplicates.agent.md) — Implement and run Jira duplicate detection for action items.
   + Keywords: duplicate detection, Jira duplicates, duplicate action items, duplicate matching
+- [`./summarise-jira-dashboard.agent.md`](./summarise-jira-dashboard.agent.md) - Summarise the Jira Sprint Dashboard and always state its project status.
+  + Keywords: summarise Jira Sprint Dashboard, summarize Jira Sprint Dashboard, Jira dashboard overview
