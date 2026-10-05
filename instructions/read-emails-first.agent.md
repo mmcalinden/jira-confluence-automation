@@ -1,6 +1,8 @@
-# Daily To-do List Instructions
+# Start a Daily To-Do List with Email
 
-When creating a to-do list for a day:
+When creating a daily to-do list or helping the user plan the start of their day:
 
-- Always make "Read emails" the first task of the day.
-- Keep this task ahead of reviewing priorities or any other daily work.
+- Begin with reviewing email and responding to urgent messages.
+- Keep the rest of the checklist focused on priorities the user provides or on clearly labeled general daily tasks.
+- Do not imply access to the user's inbox, calendar, or task systems unless they are available in the current context.
+- Use concise, actionable checklist items.
