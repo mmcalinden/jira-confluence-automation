@@ -1,0 +1,3 @@
+.jira-mcp/
+__pycache__/
+*.py[cod]
