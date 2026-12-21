@@ -10,6 +10,7 @@
                 "-File",
                 "${workspaceFolder}\\.vscode\\mcp-echo.ps1"
             ]
+            
         },
         "jira-ticket-creation": {
             "type": "stdio",
@@ -24,6 +25,10 @@
                 "JIRA_EMAIL": "${input:jiraEmail}",
                 "JIRA_API_TOKEN": "${input:jiraApiToken}"
             }
+        },
+        "github": {
+            "type": "http",
+            "url": "https://api.githubcopilot.com/mcp/"
         }
     },
     "inputs": [
@@ -45,3 +50,4 @@
         }
     ]
 }
+
